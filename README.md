@@ -21,7 +21,7 @@ npm run dev      # http://localhost:5173
 ```bash
 npm run build    # output in dist/
 ```
-The site is deployed automatically to **GitHub Pages** on every push to `main` (see `.github/workflows/deploy.yml`):
+The build also creates an `index.html` for every route (`scripts/postbuild.mjs`) so each page loads with a proper status. The site is deployed automatically to **GitHub Pages** on every push to `main` (see `.github/workflows/deploy.yml`):
 https://mukeshsingh1234.github.io/aka-podcast/
 
 ## Editing content
