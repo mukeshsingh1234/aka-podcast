@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { CHANNEL, EPISODES } from "../data.js";
+import { LOGO } from "../data.js";
 import Reveal, { Counter } from "../components/Reveal.jsx";
 import { Feature, PageHero, SectionHead } from "../components/Sections.jsx";
 
@@ -53,7 +54,7 @@ export default function Partner() {
       <section className="section section--alt">
         <div className="container split">
           <Reveal className="split-media">
-            <img src="/logo.jpg" alt="AKA Podcast" />
+            <img src={LOGO} alt="AKA Podcast" />
             <span className="frame" />
           </Reveal>
           <Reveal delay={1}>

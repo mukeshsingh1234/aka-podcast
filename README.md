@@ -21,7 +21,8 @@ npm run dev      # http://localhost:5173
 ```bash
 npm run build    # output in dist/
 ```
-`dist/` can be deployed to Netlify or Vercel (`public/_redirects` and `vercel.json` are included for page routing).
+The site is deployed automatically to **GitHub Pages** on every push to `main` (see `.github/workflows/deploy.yml`):
+https://mukeshsingh1234.github.io/aka-podcast/
 
 ## Editing content
 All content lives in [`src/data.js`](src/data.js):

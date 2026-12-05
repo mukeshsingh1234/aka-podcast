@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { CHANNEL, EPISODES, SHORTS, CATEGORIES, POSTS, FAQS, durationToMinutes } from "../data.js";
+import { LOGO } from "../data.js";
 import Reveal, { Counter } from "../components/Reveal.jsx";
 import { EpisodeCard, PostCard, ShortCard, VideoThumb, initials } from "../components/Cards.jsx";
 import { YouTubeIcon, PlayIcon, Wave } from "../components/Icons.jsx";
@@ -70,7 +71,7 @@ export default function Home() {
           <Reveal delay={2} className="hero-visual">
             <span className="ring" />
             <span className="ring" />
-            <img className="logo-big" src="/logo.jpg" alt="AKA Podcast – Atithi Kab Aaoge logo" />
+            <img className="logo-big" src={LOGO} alt="AKA Podcast – Atithi Kab Aaoge logo" />
             <div className="hero-badge b1"><span className="live-dot" /> <span>New episode <b>Live</b></span></div>
             <div className="hero-badge b2"><Wave bars={5} /> <span><b>{Math.round(totalMinutes / 60)}+ hours</b> of stories</span></div>
           </Reveal>
@@ -188,7 +189,7 @@ export default function Home() {
       <section className="section section--alt">
         <div className="container split">
           <Reveal className="split-media">
-            <img src="/logo.jpg" alt="AKA Podcast set: two chairs, a mic and two cups of tea" />
+            <img src={LOGO} alt="AKA Podcast set: two chairs, a mic and two cups of tea" />
             <span className="frame" />
           </Reveal>
           <Reveal delay={1}>

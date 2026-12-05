@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { CHANNEL } from "../data.js";
+import { LOGO } from "../data.js";
 import { YouTubeIcon } from "./Icons.jsx";
 
 const LINKS = [
@@ -22,7 +23,7 @@ const MORE = [
 export function Brand() {
   return (
     <Link to="/" className="brand" aria-label="AKA Podcast home">
-      <img src="/logo.jpg" alt="AKA Podcast logo" />
+      <img src={LOGO} alt="AKA Podcast logo" />
       <div className="brand-text">
         <strong>A<span>K</span>A Podcast</strong>
         <small>Atithi Kab Aaoge</small>

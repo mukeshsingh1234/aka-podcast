@@ -283,3 +283,4 @@ export const durationToMinutes = (d) => {
   const p = d.split(":").map(Number);
   return p.length === 3 ? p[0] * 60 + p[1] : p[0];
 };
+export const LOGO = `${import.meta.env.BASE_URL}logo.jpg`;
