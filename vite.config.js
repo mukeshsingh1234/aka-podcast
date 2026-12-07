@@ -1,8 +1,8 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
-// GitHub Pages serves the site from /aka-podcast/
-export default defineConfig(({ command, isPreview }) => ({
-  base: command === "build" || isPreview ? "/aka-podcast/" : "/",
+// GitHub Pages project site: https://<user>.github.io/aka-podcast/
+export default defineConfig({
+  base: "/aka-podcast/",
   plugins: [react()],
-}));
+});

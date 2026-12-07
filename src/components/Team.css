@@ -1,0 +1,44 @@
+/* Meet the Team – uses the site theme variables (gold / black / cream, Bebas + Poppins) */
+.team-section { scroll-margin-top: 80px; }
+
+.team-header { text-align: center; max-width: 680px; margin: 0 auto 60px; }
+.team-header h2 { margin: 14px 0 16px; }
+.team-header .lead { margin-inline: auto; }
+
+.team-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+
+.team-card {
+  position: relative; height: 100%; display: flex; flex-direction: column; overflow: hidden;
+  border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line-soft);
+}
+.team-card:hover { border-color: var(--line); box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5), var(--glow); }
+
+/* A4 portrait proportions (210 × 297 mm), photos in full colour */
+.team-photo { position: relative; aspect-ratio: 210 / 297; overflow: hidden; background: var(--surface-2); }
+.team-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 1.1s var(--ease); }
+.team-card:hover .team-photo img { transform: scale(1.05); }
+.team-photo::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(180deg, transparent 78%, rgba(6, 6, 6, 0.55)); /* light shade only, keeps the number readable */
+}
+.team-num {
+  position: absolute; left: 18px; bottom: 6px; z-index: 2; font-family: var(--font-display); font-size: 4.5rem; line-height: 1;
+  color: transparent; -webkit-text-stroke: 1.5px rgba(244, 238, 226, 0.6); transition: color 0.4s, -webkit-text-stroke-color 0.4s;
+}
+.team-card:hover .team-num { color: var(--gold); -webkit-text-stroke-color: var(--gold); }
+
+.team-info { padding: 24px 26px 28px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.team-info h3 { font-size: 2rem; }
+.team-role {
+  align-self: flex-start; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--gold); padding: 6px 14px; border-radius: 100px; background: rgba(245, 177, 26, 0.1); border: 1px solid var(--line);
+}
+.team-info p { color: var(--muted); font-size: 0.93rem; }
+
+@media (max-width: 960px) {
+  .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .team-grid { grid-template-columns: minmax(0, 1fr); max-width: 420px; margin-inline: auto; }
+  .team-header { margin-bottom: 44px; }
+}

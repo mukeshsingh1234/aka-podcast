@@ -1,31 +1,32 @@
-# AKA Podcast – Atithi Kab Aaoge 🎙️
+# AKA Podcast – website (React + Vite)
 
-**Every Conversation Holds a Story** (Har Baat Mein Ek Kahani)
+## Chalane ke commands
 
-The official website for the [A.k.A (Atithi Kab Aaoge) Podcast](https://www.youtube.com/@A.k.AAtithiKabAaogePodcast): raw and real conversations with creators, entrepreneurs, artists and changemakers.
-
-Built with **React + Vite** in a premium dark theme based on the logo colours (black, gold and cream).
-
-## Pages
-- Home, Episodes, Episode detail pages, Guests, Shorts
-- Blog with articles, About, Be a Guest, Partner With Us
-- FAQ, Contact, Privacy Policy, 404
-
-## Run locally
 ```bash
-npm install
-npm run dev      # http://localhost:5173
+npm install        # pehli baar (dependencies)
+npm run dev        # local preview → http://localhost:5173/aka-podcast/
+npm run build      # production build → dist/ folder
+npm run preview    # built site ka preview
 ```
 
-## Build for production
-```bash
-npm run build    # output in dist/
-```
-The build also creates an `index.html` for every route (`scripts/postbuild.mjs`) so each page loads with a proper status. The site is deployed automatically to **GitHub Pages** on every push to `main` (see `.github/workflows/deploy.yml`):
-https://mukeshsingh1234.github.io/aka-podcast/
+## Content kaise badlein
 
-## Editing content
-All content lives in [`src/data.js`](src/data.js):
-- `EPISODES`: add a new episode at the top of the list (its page is created automatically)
-- `SHORTS`, `POSTS` (blog), `FAQS`
-- `CONTACT`: add your email, WhatsApp, Instagram or a Formspree URL so the forms deliver messages
+Saara content `src/data.js` mein hai: episodes, shorts, blog posts, FAQ, contact details.
+Naya episode jodne ke liye `EPISODES` list mein sabse upar ek naya object add karein.
+
+## Folder structure
+
+- `src/pages/`: saare pages (Home, Episodes, Blog, About, Contact…)
+- `src/components/anim.jsx`: animations (Reveal, Split text, Counter, Marquee, Hero canvas…)
+- `src/components/ui.jsx`: cards, sections, FAQ, CTA
+- `src/components/layout.jsx`: header, footer, loader, cursor, scroll progress
+- `src/styles.css`: poora design
+- `public/logo.jpg`: logo
+
+## GitHub Pages par deploy
+
+`npm run build` ke baad `dist/` folder ka content `aka-podcast` repo mein publish karein
+(ya `gh-pages` branch par). `dist/404.html` apne aap banta hai, isliye `/aka-podcast/episodes/...`
+jaise direct links bhi kaam karte hain.
+
+Repo ka naam badle to `vite.config.js` mein `base` bhi badlein.
